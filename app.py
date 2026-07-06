@@ -13,7 +13,7 @@ st.title("PCA + K-Means + SVM sobre MNIST")
 
 @st.cache_data
 def cargar_datos():
-    df = pd.read_csv("train.csv")  # debes subir un train.csv reducido al repo
+    df = pd.read_csv("train_muestra.csv")  # debes subir un train.csv reducido al repo
     X = df.drop(columns=["label"]) / 255.0
     y = df["label"]
     return X, y
