@@ -9,7 +9,7 @@ from sklearn.svm import SVC
 from sklearn.model_selection import train_test_split
 from sklearn.metrics import accuracy_score, classification_report, confusion_matrix, ConfusionMatrixDisplay
 
-st.title("PCA + K-Means + SVM sobre MNIST")
+st.title("PCA + K-Means + SVM sobre MNIST - Jeimy Palma")
 
 @st.cache_data
 def cargar_datos():
